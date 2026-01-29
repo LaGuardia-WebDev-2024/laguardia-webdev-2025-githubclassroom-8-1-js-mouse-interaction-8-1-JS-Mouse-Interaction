@@ -13,9 +13,7 @@ void setup(){
   fill(48, 130, 31);
   rect(276, 103, 12, 32); 
 
-  // take a bite out of the tomato!
-  fill(255, 255, 255);
-  ellipse(175, 200, 30, 30);
+  
 }
 
 //🎯Variable Declarations Go Here
@@ -23,6 +21,18 @@ void setup(){
 
 //🟢Draw Function - Runs on Repeat
 draw = function(){  
+
+// take a bite out of the tomato!
+  fill(mouseX, mouseY, 0);
+  ellipse(mouseX, mouseY, 90, 65);
+
+
+fill (190, 0, 0);
+textSize(18);
+
+  if(mousePressed){
+    text("Manzana", random(0,600), random(0,400));
+  }
 
 };
 
