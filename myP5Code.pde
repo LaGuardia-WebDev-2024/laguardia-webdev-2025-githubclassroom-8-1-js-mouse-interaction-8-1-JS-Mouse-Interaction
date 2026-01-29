@@ -23,8 +23,16 @@ void setup(){
 draw = function(){  
 
 // take a bite out of the tomato!
-  fill(255, 255, 255);
+  fill(mouseX, mouseY, 0);
   ellipse(mouseX, mouseY, 90, 65);
+
+
+fill (190, 0, 0);
+textSize(18);
+
+  if(mousePressed){
+    text("Manzana", random(0,600), random(0,400));
+  }
 
 };
 
